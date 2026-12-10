@@ -46,6 +46,7 @@ p{margin:0 0 1rem}
 .nav ul{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0}
 .nav a{display:inline-block;padding:.5rem 0;text-decoration:none;font-weight:500}
 .nav a:hover{color:var(--primary-deep)}
+.nav__login{display:none}
 .header__actions{display:flex;align-items:center;gap:.5rem}
 .cart-count{display:inline-grid;place-items:center;min-width:1.4rem;height:1.4rem;padding:0 .3rem;border-radius:var(--radius-pill);background:var(--accent);color:var(--paper);font-size:.75rem}
 .menu-toggle{display:none;width:43px;height:43px;border:1px solid var(--border);border-radius:50%;background:var(--white);cursor:pointer;place-items:center}
@@ -53,6 +54,7 @@ p{margin:0 0 1rem}
   .menu-toggle{display:grid}
   .header__actions{margin-left:auto}
   .header__actions .login{display:none}
+  .nav__login{display:list-item}
   .nav{display:none;position:absolute;inset:100% 0 auto 0;background:var(--paper);border-bottom:1px solid var(--border);padding:.5rem 1rem 1rem}
   .nav.is-open{display:block}
   .nav ul{flex-direction:column;gap:0}
