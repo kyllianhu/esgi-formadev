@@ -195,3 +195,11 @@ p{margin:0 0 1rem}
   .cart__item{grid-template-columns:minmax(0,1fr) auto auto;gap:1.25rem}
   .cart__item>a{grid-column:auto}
 }
+
+/* Formulaires de page */
+.page-form{display:grid;gap:1rem;width:min(100%,36rem);margin-bottom:var(--space-section);padding:clamp(1rem,4vw,2rem);background:var(--white);border:1px solid var(--border);border-radius:var(--radius-card)}
+.page-form__field{display:grid;gap:.375rem}
+.page-form label{font-weight:600}
+.page-form textarea{height:auto;min-height:8rem;padding:.75rem 1.25rem;border-radius:var(--radius-card);resize:vertical}
+.page-form .btn{justify-self:start}
+.page-form .form-msg{min-height:0;margin:0}
