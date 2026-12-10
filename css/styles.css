@@ -183,3 +183,15 @@ p{margin:0 0 1rem}
 }
 @media (min-width:900px){#grille{grid-template-columns:repeat(3,1fr)}}
 .product__intro .cover{font-size:clamp(3rem,8vw,6rem)}
+
+/* Panier */
+.cart{max-width:48rem;padding-bottom:var(--space-section)}
+.cart__items{list-style:none;padding:0;margin:0}
+.cart__item{display:grid;grid-template-columns:1fr auto;align-items:center;gap:.75rem;padding:1rem 0;border-bottom:1px solid var(--border)}
+.cart__item>a{grid-column:1/-1;font-weight:600;text-underline-offset:.2em}
+.cart__total{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin:0 0 1.5rem;padding:1.25rem 0;font-weight:600}
+.cart__total dd{margin:0}
+@media (min-width:600px){
+  .cart__item{grid-template-columns:minmax(0,1fr) auto auto;gap:1.25rem}
+  .cart__item>a{grid-column:auto}
+}
